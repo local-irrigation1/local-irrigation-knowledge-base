@@ -5,6 +5,8 @@
 
 ## Sprinkler Systems
 
+* [Seasonal Sprinkler Adjustment](seasonal-sprinkler-adjustment.md)
+* [Irrigation Controller Repair](irrigation-controller-repair.md)
 * [Double Check Valve Assembly](double-check-valve-assembly.md)
 * [High Sprinkler Water Pressure](high-sprinkler-water-pressure.md)
 * [Insured Sprinkler Contractor](insured-sprinkler-contractor.md)
@@ -12,4 +14,7 @@
 ## More Topics
 
 * [System Calibration](system-calibration.md)
+* [PVC Pipes](pvc-pipes.md)
 * [Leakage Detection](leakage-detection.md)
+* [Wet Spots](wet-spots.md)
+* [Local Irrigation office in Palm Harbor, FL](office-palm-harbor.md)

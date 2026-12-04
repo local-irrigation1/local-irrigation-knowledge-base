@@ -1,4 +1,4 @@
-# Local Irrigation
+# Clearwater Lawn Sprinkler Knowledge Base
 
 Educational and promotional guide to Local Irrigation.
 

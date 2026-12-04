@@ -1,10 +1,10 @@
 $schema: https://api.gitbook.com/gitbook-docs.yaml
 site:
-  title: "Local Irrigation Knowledge Base"
+  title: "Clearwater Lawn Sprinkler Knowledge Base"
   structure:
     - type: space
       key: knowledge-base
-      title: "Local Irrigation Knowledge Base"
+      title: "Clearwater Lawn Sprinkler Knowledge Base"
       path: knowledge-base
       default: true
       content:

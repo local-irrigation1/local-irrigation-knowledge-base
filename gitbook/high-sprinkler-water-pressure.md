@@ -18,7 +18,7 @@ High sprinkler water pressure appears as a downstream consequence of conditions 
 
 ### Common signs of an over-pressurized sprinkler system
 
-An over-pressurized sprinkler system produces recognizable signs during and after a run cycle. Misting or fogging at spray heads is the most common visual indicator, appearing as a fine haze rather than a defined arc. Heads that pop up and then blow off their caps entirely point to pressure well above the rated maximum. Wet spots that appear between heads, rather than at the head location, often trace back to lateral line cracks caused by pressure surges. [Wet spots](https://local-irrigation.mintlify.site/wet-spots) in low-lying areas of the lawn can form when excessive flow rate saturates the soil faster than it drains. Streaking or uneven green patches in the turf follow from distorted spray patterns, because the water lands outside the intended radius. Unusually high water bills during irrigation months are a measurable consequence, since excess pressure drives flow rates above the designed GPM on every zone that runs.
+An over-pressurized sprinkler system produces recognizable signs during and after a run cycle. Misting or fogging at spray heads is the most common visual indicator, appearing as a fine haze rather than a defined arc. Heads that pop up and then blow off their caps entirely point to pressure well above the rated maximum. Wet spots that appear between heads, rather than at the head location, often trace back to lateral line cracks caused by pressure surges. [Wet spots](wet-spots.md) in low-lying areas of the lawn can form when excessive flow rate saturates the soil faster than it drains. Streaking or uneven green patches in the turf follow from distorted spray patterns, because the water lands outside the intended radius. Unusually high water bills during irrigation months are a measurable consequence, since excess pressure drives flow rates above the designed GPM on every zone that runs.
 
 ### How to reduce high sprinkler pressure and what opposes it
 
@@ -30,7 +30,7 @@ Reducing high sprinkler pressure requires identifying whether the source is the 
 
 - [broken sprinkler head](https://local-irrigation.mintlify.site/broken-sprinkler-head)
 
-- [wet spots](https://local-irrigation.mintlify.site/wet-spots)
+- [wet spots](wet-spots.md)
 
 - [controller programming error](https://local-irrigation.mintlify.site/controller-programming-error)
 
