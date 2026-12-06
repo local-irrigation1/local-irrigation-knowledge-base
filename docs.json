@@ -1,7 +1,7 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Local Irrigation Knowledge Base",
+  "name": "Clearwater Lawn Sprinkler Knowledge Base",
   "colors": {
     "primary": "#0B6BB3",
     "light": "#3B9CD9",
@@ -15,16 +15,31 @@
         "pages": [
           "seasonal-sprinkler-adjustment",
           "irrigation-controller-repair",
+          "smart-irrigation-controller",
+          "wifi-sprinkler-controller",
+          "weather-based-controllers",
+          "hunter-irrigation-controller",
           "rain-bird-irrigation-controller",
           "master-valve",
+          "zone-valve-solenoid",
           "automatic-shut-off-valves",
+          "anti-siphon-valve",
           "pressure-regulating-valve",
+          "reduced-pressure-zone-assembly",
+          "double-check-valve-assembly",
+          "spray-sprinkler-head",
+          "drip-emitter",
           "drip-line",
+          "broken-sprinkler-head",
+          "low-sprinkler-water-pressure",
           "high-sprinkler-water-pressure",
+          "sprinkler-controller-malfunctions",
+          "controller-programming-error",
           "licensed-sprinkler-contractor",
           "insured-sprinkler-contractor",
           "sprinkler-controller-repair",
           "irrigation-valve-repair",
+          "sprinkler-heads",
           "drip-irrigation-components"
         ]
       },
@@ -37,7 +52,8 @@
       {
         "group": "Water Use & Rules",
         "pages": [
-          "backflow-prevention-regulations"
+          "backflow-prevention-regulations",
+          "backflow-prevention"
         ]
       },
       {
@@ -45,8 +61,15 @@
         "pages": [
           "system-calibration",
           "pvc-pipes",
+          "polyethylene-pipe",
+          "leakage-detection",
+          "clogged-nozzles",
           "uneven-water-distribution",
           "wet-spots",
+          "frozen-pipes",
+          "electrical-malfunctions",
+          "municipal-irrigation-codes",
+          "local-plumbing-codes",
           "water-conservation-measures",
           "wiring-diagrams",
           "irrigation-system-repair",
