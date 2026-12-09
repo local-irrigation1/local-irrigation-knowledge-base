@@ -7,9 +7,14 @@
 
 * [Seasonal Sprinkler Adjustment](seasonal-sprinkler-adjustment.md)
 * [Irrigation Controller Repair](irrigation-controller-repair.md)
+* [Automatic Shut-Off Valves](automatic-shut-off-valves.md)
 * [Double Check Valve Assembly](double-check-valve-assembly.md)
 * [High Sprinkler Water Pressure](high-sprinkler-water-pressure.md)
 * [Insured Sprinkler Contractor](insured-sprinkler-contractor.md)
+
+## Water Use & Rules
+
+* [Backflow Prevention Regulations](backflow-prevention-regulations.md)
 
 ## More Topics
 
@@ -17,4 +22,5 @@
 * [PVC Pipes](pvc-pipes.md)
 * [Leakage Detection](leakage-detection.md)
 * [Wet Spots](wet-spots.md)
+* [Local Irrigation office in Clearwater, FL](office-clearwater.md)
 * [Local Irrigation office in Palm Harbor, FL](office-palm-harbor.md)
