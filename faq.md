@@ -6,11 +6,11 @@ Seasonal sprinkler adjustment, called seasonal sprinkler tuning, is the process 
 
 ## What is winterization and blowout?
 
-Winterization and blowout, called sprinkler blowout or irrigation winterization, is the process of draining and purging water from a sprinkler system's pipes, valves, heads, and backflow device using compressed air. No standing water remains. This eliminates the risk of water freezing, expanding, and cracking the system during cold weather. Winterization and blowout is a type of sprinkler system maintenance performed at the end of the irrigation season, before ground temperatures drop far enough to threaten the lines. Local Irrigation serves Clearwater and the surrounding area as a licensed, bonded, and insured contractor for this service.
+Winterization and blowout, called sprinkler blowout or irrigation winterization, is the process of draining and purging water from a sprinkler system's pipes, valves, heads, and backflow device using compressed air. No standing water remains. This eliminates the risk of water freezing, expanding, and cracking the system during cold weather. Winterization and blowout is a type of sprinkler system maintenance performed at the end of the irrigation season, before ground temperatures drop far enough to threaten the lines. Local Irrigation is an Insured; Licensed; Bonded; Licensed, Bonded, and Insured.
 
 ## What is system calibration?
 
-System calibration, called Equipment Calibration, is the adjustment of a sprinkler system's pressure, flow rate, nozzle alignment, and zone timing so that every part of the landscape receives water at the rate and coverage the design specifies. Calibration is a type of Irrigation System Adjustment. That broader category of work keeps a sprinkler system performing to its original specification rather than drifting toward waste or dry spots. Local Irrigation serves Clearwater and the surrounding area as a licensed, bonded, and insured contractor. Local Irrigation handles scheduling and service details for the area.
+System calibration, called Equipment Calibration, is the adjustment of a sprinkler system's pressure, flow rate, nozzle alignment, and zone timing so that every part of the landscape receives water at the rate and coverage the design specifies. Calibration is a type of Irrigation System Adjustment. That broader category of work keeps a sprinkler system performing to its original specification rather than drifting toward waste or dry spots. Local Irrigation serves Clearwater and the surrounding area as a licensed, bonded, and insured contractor. Calibration scheduling and service details may vary by contractor and system size.
 
 ## What is irrigation controller repair?
 
@@ -46,7 +46,7 @@ A zone valve solenoid, called an irrigation solenoid, is an electromechanical va
 
 ## What are automatic shut-off valves?
 
-Automatic shut-off valves, called Automatic Safety Valves, are a type of valve that stops water flow on its own the moment a leak, burst, or pressure fault is detected in a sprinkler or irrigation system, covering supply lines, zone valves, lateral pipes and the main feed without any manual action from the homeowner. Local Irrigation serves Clearwater and the surrounding area with licensed, bonded and insured irrigation work that includes sprinkler installation, repair and inspection. Appointment and service-area details come from Local Irrigation.
+Automatic shut-off valves, called Automatic Safety Valves, are a type of valve that stops water flow on its own the moment a leak, burst, or pressure fault is detected in a sprinkler or irrigation system, covering supply lines, zone valves, lateral pipes and the main feed without any manual action from the homeowner. Local Irrigation serves Clearwater and the surrounding area with licensed, bonded and insured irrigation work that includes sprinkler installation, repair and inspection.
 
 ## What is an anti-siphon valve?
 
@@ -74,7 +74,7 @@ A drip emitter, called a dripline emitter, is an irrigation component that deliv
 
 ## What is drip line?
 
-Drip line, called emitter hose or inline emitter tubing, is a type of drip irrigation tubing with factory-installed emitters built directly into the tubing wall at fixed intervals, designed to deliver water slowly and precisely at root level rather than broadcasting it through the air. Unlike a pop-up sprinkler or a rotor that throws water across a wide arc, drip line releases water at a controlled trickle, keeping moisture in the root zone where plants absorb it. Local Irrigation serves Clearwater and the surrounding area with licensed, bonded and insured irrigation services that include drip line installation, repair and inspection. Appointment and service-area details come from Local Irrigation.
+Drip line, called emitter hose or inline emitter tubing, is a type of drip irrigation tubing with factory-installed emitters built directly into the tubing wall at fixed intervals, designed to deliver water slowly and precisely at root level rather than broadcasting it through the air. Unlike a pop-up sprinkler or a rotor that throws water across a wide arc, drip line releases water at a controlled trickle, keeping moisture in the root zone where plants absorb it. Drip line installation, repair and inspection are services that licensed, bonded and insured irrigation contractors may offer to homeowners in Clearwater and the surrounding area.
 
 ## What are PVC pipes?
 
@@ -86,7 +86,7 @@ Polyethylene pipe, commonly called PE pipe or poly pipe, is a flexible plastic p
 
 ## What is leakage detection?
 
-Leakage detection, called Leak Locating, is the systematic process of locating unintended fluid escapes in a pressurized system, covering pressure testing, acoustic listening, flow metering, thermal imaging and sensor-based monitoring across residential and commercial irrigation networks. Leakage detection is a type of Condition Assessment. A diagnostic category that evaluates the functional state of a system without necessarily repairing or replacing any part of it. Local Irrigation serves Clearwater and the surrounding area as a licensed, bonded and insured contractor for sprinkler inspection, irrigation repair and related diagnostic work. Appointment and service-area details come from Local Irrigation.
+Leakage detection, called Leak Locating, is the systematic process of locating unintended fluid escapes in a pressurized system, covering pressure testing, acoustic listening, flow metering, thermal imaging and sensor-based monitoring across residential and commercial irrigation networks. Leakage detection is a type of Condition Assessment. A diagnostic category that evaluates the functional state of a system without necessarily repairing or replacing any part of it. Local Irrigation is an Insured; Licensed; Bonded; Licensed, Bonded, and Insured.
 
 ## What is a broken sprinkler head?
 
@@ -106,7 +106,7 @@ High sprinkler water pressure, called over-pressurization, occurs when water pre
 
 ## What is uneven water distribution?
 
-Uneven water distribution, called inconsistent watering, occurs when an irrigation system delivers different volumes of water across a coverage area. Some zones become saturated. Others stay dry. The result is patchy grass, stressed plants, wasted water, and accelerating turf decline across residential and commercial landscapes in Clearwater, FL. Uneven water distribution is classified as a Water Distribution Issue, meaning the root problem lies in how water moves through the system rather than in the soil or plant itself. Irregular watering of this kind is one of the most common reasons lawns develop brown patches, fungal growth, and compaction problems even when the irrigation timer runs on schedule. Appointment and service-area details come from Local Irrigation.
+Uneven water distribution, called inconsistent watering, occurs when an irrigation system delivers different volumes of water across a coverage area. Some zones become saturated. Others stay dry. The result is patchy grass, stressed plants, wasted water, and accelerating turf decline across residential and commercial landscapes in Clearwater, FL. Uneven water distribution is classified as a Water Distribution Issue, meaning the root problem lies in how water moves through the system rather than in the soil or plant itself. Irregular watering of this kind is one of the most common reasons lawns develop brown patches, fungal growth, and compaction problems even when the irrigation timer runs on schedule.
 
 ## What are wet spots?
 
@@ -146,7 +146,7 @@ A licensed sprinkler contractor is typically a legally authorized trade professi
 
 ## What is an insured sprinkler contractor?
 
-An insured sprinkler contractor, called a bonded sprinkler contractor, is a type of licensed sprinkler contractor who carries active general liability insurance and workers compensation coverage alongside a valid state contractor license. These three credentials together, license, liability policy, and workers comp, define what separates an insured sprinkler contractor from an uninsured one, and they protect the property owner, the crew, and the job site from financial loss when something goes wrong during installation, repair, or routine maintenance of an irrigation system.
+A bonded sprinkler contractor, often described as an insured sprinkler contractor, is typically a licensed sprinkler contractor who may carry liability insurance and workers compensation coverage alongside a valid state contractor license. These three credentials together, license, liability policy, and workers comp, define what separates an insured sprinkler contractor from an uninsured one, and they protect the property owner, the crew, and the job site from financial loss when something goes wrong during installation, repair, or routine maintenance of an irrigation system.
 
 ## What are water conservation measures?
 
@@ -154,7 +154,7 @@ Water conservation measures, called water saving strategies, are actions taken t
 
 ## What are wiring diagrams?
 
-Wiring diagrams, called electrical schematics, are technical drawings that map the connections, components and current paths inside an electrical system using standardized symbols, labeled lines, wire gauge callouts, voltage references and connection points so a technician can trace every circuit without touching a single wire. Wiring diagrams are a type of Technical Drawings, sitting alongside piping layouts and mechanical schematics in the broader family of engineering documentation. In irrigation, sprinkler wiring diagrams are the primary reference a contractor uses to install, test and repair the low-voltage control wiring that runs from a timer or controller to each valve zone. Scheduling and service questions for the area go through Local Irrigation. Local Irrigation handles scheduling and service details for the area.
+Wiring diagrams, called electrical schematics, are technical drawings that map the connections, components and current paths inside an electrical system using standardized symbols, labeled lines, wire gauge callouts, voltage references and connection points so a technician can trace every circuit without touching a single wire. Wiring diagrams are a type of Technical Drawings, sitting alongside piping layouts and mechanical schematics in the broader family of engineering documentation. In irrigation, sprinkler wiring diagrams are the primary reference a contractor uses to install, test and repair the low-voltage control wiring that runs from a timer or controller to each valve zone. Scheduling and service questions for the area go through Local Irrigation. Calibration scheduling and service details may vary by contractor and system size.
 
 ## What is irrigation system repair?
 
@@ -166,11 +166,11 @@ Sprinkler controller repair, called sprinkler timer repair, is the diagnostic an
 
 ## What is irrigation valve repair?
 
-Irrigation valve repair, called Irrigation Control Valve Repair, is the diagnosis and correction of faults in zone control valves. These valves regulate water flow through a sprinkler system. Covered faults include leaking diaphragms, failed solenoids, cracked valve bodies, blocked ports, and electrical wiring faults that prevent a zone from opening or closing on command. Irrigation valve repair is a type of Sprinkler Repair Service, sitting within the broader category of sprinkler system maintenance that keeps turf and landscape zones watered at the right pressure and on the right schedule. Local Irrigation handles irrigation repair throughout Clearwater and the surrounding area. Local Irrigation handles scheduling and service details for the area.
+Irrigation valve repair, called Irrigation Control Valve Repair, is the diagnosis and correction of faults in zone control valves. These valves regulate water flow through a sprinkler system. Covered faults include leaking diaphragms, failed solenoids, cracked valve bodies, blocked ports, and electrical wiring faults that prevent a zone from opening or closing on command. Irrigation valve repair is a type of Sprinkler Repair Service, sitting within the broader category of sprinkler system maintenance that keeps turf and landscape zones watered at the right pressure and on the right schedule. Local Irrigation handles irrigation repair throughout Clearwater and the surrounding area. Calibration scheduling and service details may vary by contractor and system size.
 
 ## What is backflow prevention?
 
-Backflow prevention, called a backflow valve or cross-connection control, is a set of measures and mechanical assemblies that stop non-potable water from reversing into a potable water supply line. It protects drinking water from contamination caused by pressure drops, back-siphonage, and back-pressure events across irrigation zones, hose bibs, and service connections. Backflow prevention is a type of Water System Protection. Local Irrigation serves Clearwater and surrounding cities with licensed, bonded, and insured irrigation work that includes backflow inspection and maintenance. Local scheduling and service details are available from Local Irrigation.
+Backflow prevention, called a backflow valve or cross-connection control, is a set of measures and mechanical assemblies that stop non-potable water from reversing into a potable water supply line. It protects drinking water from contamination caused by pressure drops, back-siphonage, and back-pressure events across irrigation zones, hose bibs, and service connections. Backflow prevention is a type of Water System Protection. Backflow inspection and maintenance are commonly part of irrigation work in the Clearwater area, and licensed, bonded, and insured contractors can handle these tasks on irrigation zones and service connections. Local scheduling and service details are available from Local Irrigation.
 
 ## What are sprinkler heads?
 
