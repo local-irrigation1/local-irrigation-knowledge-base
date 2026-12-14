@@ -24,7 +24,7 @@ Florida adds regulatory layers. Sprinkler system work in the state intersects wi
 
 An uninsured sprinkler contractor represents the direct opposite of the entity described here. Such a technician carries no liability policy. Any property damage — a cracked pipe flooding a foundation or a trench that damages a buried utility line — becomes the homeowner's financial responsibility. DIY sprinkler repair carries identical exposure: no license, no insurance, and no professional accountability. The risk level stays the same.
 
-The price difference between a local insured sprinkler contractor and an uninsured one can vanish after one incident. A liability claim on a damaged driveway, a workers compensation dispute from an injured laborer, or a failed inspection that requires complete removal and reinstallation of a new system all generate costs that exceed the original bid gap. [Irrigation system repair](https://local-irrigation.mintlify.site/irrigation-system-repair) performed under proper licensing limits exposure in these events.
+The price difference between a local insured sprinkler contractor and an uninsured one can vanish after one incident. A liability claim on a damaged driveway, a workers compensation dispute from an injured laborer, or a failed inspection that requires complete removal and reinstallation of a new system all generate costs that exceed the original bid gap. [Irrigation system repair](irrigation-system-repair.md) performed under proper licensing limits exposure in these events.
 
 ### Signs a property needs a licensed sprinkler installer
 

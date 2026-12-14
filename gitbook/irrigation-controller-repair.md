@@ -14,7 +14,7 @@ Sprinkler Controller Repair includes testing of the transformer and power supply
 
 Most residential controller repairs take 30 to 90 minutes. A wiring fault located inside a conduit run can increase the job to a half-day. Repair work covers controllers with 4 to 48 station outputs. This range includes single-zone timers on small residential properties through multi-zone panels serving commercial sites and HOA common areas.
 
-Repair success depends on parts availability. When a replacement circuit board or zone module is in stock, full function returns during the same visit in the majority of cases. Technicians replace one to three components per job on average. The parts replaced most often include a zone output module, transformer, or terminal block. [Irrigation system repair](https://local-irrigation.mintlify.site/irrigation-system-repair) encompasses controller work together with valve, pipe, and head repairs. One service call can therefore resolve several issues simultaneously.
+Repair success depends on parts availability. When a replacement circuit board or zone module is in stock, full function returns during the same visit in the majority of cases. Technicians replace one to three components per job on average. The parts replaced most often include a zone output module, transformer, or terminal block. [Irrigation system repair](irrigation-system-repair.md) encompasses controller work together with valve, pipe, and head repairs. One service call can therefore resolve several issues simultaneously.
 
 ### Irrigation controller repair relates to the broader sprinkler system
 
@@ -36,7 +36,7 @@ Irrigation controller repair differs from Irrigation Controller Replacement, New
 
 - [lawn sprinkler system contractor](https://local-irrigation.mintlify.site/lawn-sprinkler-system-contractor)
 
-- [irrigation system repair](https://local-irrigation.mintlify.site/irrigation-system-repair)
+- [irrigation system repair](irrigation-system-repair.md)
 
 ---
 

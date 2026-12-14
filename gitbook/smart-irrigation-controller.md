@@ -14,7 +14,7 @@ A [lawn sprinkler system contractor](https://local-irrigation.mintlify.site/lawn
 
 Smart irrigation controllers ship in configurations that handle 4 to 16 zones. Expandable models reach higher counts for large commercial properties. Zone count is the first specification to confirm before purchasing, because a controller with too few outputs forces a technician to wire multiple heads onto one zone, which undermines the precision scheduling the device is designed to deliver. Connectivity is either Wi-Fi, Bluetooth, or both. Wi-Fi models pull daily weather data automatically and allow schedule changes from anywhere, while Bluetooth-only units require a phone within range. Power supply for hardwired models runs on 24V AC from a plug-in transformer, while battery-powered versions use four to six AA cells and suit locations without a nearby outlet. Water flow rate, measured in gallons per minute, is not set by the controller itself but is monitored through an optional inline flow sensor; most residential zones run between 2 and 15 gallons per minute, and the controller flags readings outside the expected range as a possible leak or broken head.
 
-[Weather-based controllers](https://local-irrigation.mintlify.site/weather-based-controllers) use evapotranspiration data to calculate exactly how much water the landscape lost to heat and wind, then schedule only enough run time to replace it, which is the core efficiency mechanism that separates smart controllers from fixed-timer devices.
+[Weather-based controllers](weather-based-controllers.md) use evapotranspiration data to calculate exactly how much water the landscape lost to heat and wind, then schedule only enough run time to replace it, which is the core efficiency mechanism that separates smart controllers from fixed-timer devices.
 
 ### How a smart irrigation controller relates to the broader sprinkler system
 
@@ -38,7 +38,7 @@ An upgrade to smart irrigation controller is worth considering when a property i
 
 - [lawn sprinkler system contractor](https://local-irrigation.mintlify.site/lawn-sprinkler-system-contractor)
 
-- [weather-based controllers](https://local-irrigation.mintlify.site/weather-based-controllers)
+- [weather-based controllers](weather-based-controllers.md)
 
 - [hunter irrigation controller](https://local-irrigation.mintlify.site/hunter-irrigation-controller)
 
