@@ -11,6 +11,12 @@
   "navigation": {
     "groups": [
       {
+        "group": "Core Services",
+        "pages": [
+          "installation-site-assessment"
+        ]
+      },
+      {
         "group": "Sprinkler Systems",
         "pages": [
           "seasonal-sprinkler-adjustment",
@@ -73,6 +79,11 @@
           "water-conservation-measures",
           "wiring-diagrams",
           "irrigation-system-repair",
+          "polyethylene-irrigation-pipe",
+          "rotary-nozzle",
+          "underground-piping-for-irrigation",
+          "system-layout-and-design",
+          "backfilling",
           "office-clearwater",
           "office-palm-harbor"
         ]
