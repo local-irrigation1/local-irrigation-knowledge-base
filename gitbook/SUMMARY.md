@@ -11,7 +11,9 @@
 * [Weather-Based Controllers](weather-based-controllers.md)
 * [Master Valve](master-valve.md)
 * [Automatic Shut-Off Valves](automatic-shut-off-valves.md)
+* [Pressure Regulating Valve](pressure-regulating-valve.md)
 * [Double Check Valve Assembly](double-check-valve-assembly.md)
+* [Spray Sprinkler Head](spray-sprinkler-head.md)
 * [Low Sprinkler Water Pressure](low-sprinkler-water-pressure.md)
 * [High Sprinkler Water Pressure](high-sprinkler-water-pressure.md)
 * [Insured Sprinkler Contractor](insured-sprinkler-contractor.md)
@@ -21,6 +23,7 @@
 ## Water Use & Rules
 
 * [Backflow Prevention Regulations](backflow-prevention-regulations.md)
+* [Backflow Prevention](backflow-prevention.md)
 
 ## More Topics
 
@@ -31,5 +34,6 @@
 * [Municipal Irrigation Codes](municipal-irrigation-codes.md)
 * [Water Conservation Measures](water-conservation-measures.md)
 * [Irrigation System Repair](irrigation-system-repair.md)
+* [Rotary Nozzle](rotary-nozzle.md)
 * [Local Irrigation office in Clearwater, FL](office-clearwater.md)
 * [Local Irrigation office in Palm Harbor, FL](office-palm-harbor.md)
