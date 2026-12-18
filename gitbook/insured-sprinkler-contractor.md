@@ -12,7 +12,7 @@ The work a licensed sprinkler company performs spans the full irrigation lifecyc
 
 Coverage limits remain specific. Workers compensation exists as a separate policy with its own limits. Both policies must stay active at the time of the job. Contractor license status presents a binary condition: the license either remains current with the state or it does not. Years of operational experience constitutes another measurable attribute that affects insurability. Carriers examine claims history and tenure when they set premiums and coverage limits.
 
-Before hiring any sprinkler contractor, a property owner can request a certificate of insurance directly from the contractor's insurer instead of accepting a copy supplied by the contractor. That certificate lists the policy limits, the effective dates, and the insurer. The numbers therefore become verifiable rather than self-reported. [Licensed sprinkler contractor](https://local-irrigation.mintlify.site/licensed-sprinkler-contractor) verification follows the same process.
+Before hiring any sprinkler contractor, a property owner can request a certificate of insurance directly from the contractor's insurer instead of accepting a copy supplied by the contractor. That certificate lists the policy limits, the effective dates, and the insurer. The numbers therefore become verifiable rather than self-reported. [Licensed sprinkler contractor](licensed-sprinkler-contractor.md) verification follows the same process.
 
 ### How an insured sprinkler contractor relates to the broader irrigation system
 
