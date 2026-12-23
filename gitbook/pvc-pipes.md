@@ -30,7 +30,7 @@ Selection of an incorrect schedule for a pressure zone ranks among the most freq
 
 PVC pipes connect directly to every operational layer within a sprinkler system. These layers include the mainline from the water source, the zone valves that control each circuit, the lateral lines that supply individual heads, and the risers that deliver water to the surface. Sprinkler repair usually requires cutting out a section of Schedule 40 PVC, replacing a cracked fitting, or re-gluing a joint that has separated from freeze-thaw movement or root pressure. Sprinkler installation starts with placement of the mainline followed by branching of laterals from each valve. The sequence affects head spacing, coverage overlap, and zone pressure balance.
 
-PVC connects to yard drainage solutions when perforated pipe runs beneath turf to remove excess water from low areas. In drainage service the pipe experiences low or zero pressure, allowing Schedule 40 in the smallest diameter to manage the load. [Polyethylene pipe](https://local-irrigation.mintlify.site/polyethylene-pipe) appears in some flexible lateral runs within the same systems, yet PVC stays the standard for rigid mainlines and any section required to hold static pressure. Many repairs follow [leakage detection](leakage-detection.md) that pinpoints the exact location of the failed section.
+PVC connects to yard drainage solutions when perforated pipe runs beneath turf to remove excess water from low areas. In drainage service the pipe experiences low or zero pressure, allowing Schedule 40 in the smallest diameter to manage the load. [Polyethylene pipe](polyethylene-pipe.md) appears in some flexible lateral runs within the same systems, yet PVC stays the standard for rigid mainlines and any section required to hold static pressure. Many repairs follow [leakage detection](leakage-detection.md) that pinpoints the exact location of the failed section.
 
 ### PVC pipes vs. Copper pipe, PEX and polyethylene tubing
 
@@ -54,7 +54,7 @@ Sprinkler inspection checks pipe condition, joint integrity and pressure consist
 
 - [lawn sprinkler system contractor](https://local-irrigation.mintlify.site/lawn-sprinkler-system-contractor)
 
-- [polyethylene pipe](https://local-irrigation.mintlify.site/polyethylene-pipe)
+- [polyethylene pipe](polyethylene-pipe.md)
 
 ---
 

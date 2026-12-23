@@ -30,6 +30,7 @@
 
 * [System Calibration](system-calibration.md)
 * [PVC Pipes](pvc-pipes.md)
+* [Polyethylene Pipe](polyethylene-pipe.md)
 * [Leakage Detection](leakage-detection.md)
 * [Clogged Nozzles](clogged-nozzles.md)
 * [Wet Spots](wet-spots.md)
@@ -39,7 +40,9 @@
 * [Water Conservation Measures](water-conservation-measures.md)
 * [Irrigation System Repair](irrigation-system-repair.md)
 * [Rotary Nozzle](rotary-nozzle.md)
+* [Freeze Sensors for Irrigation](freeze-sensors-for-irrigation.md)
 * [Uneven Lawn Hydration](uneven-lawn-hydration.md)
 * [Plumbing Code Compliance](plumbing-code-compliance.md)
+* [Backfilling](backfilling.md)
 * [Local Irrigation office in Clearwater, FL](office-clearwater.md)
 * [Local Irrigation office in Palm Harbor, FL](office-palm-harbor.md)
