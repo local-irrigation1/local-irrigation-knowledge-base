@@ -12,7 +12,7 @@ Low water pressure is measured by three specific values: static pressure in psi,
 
 ### Signs and common problems caused by poor sprinkler flow
 
-Poor sprinkler flow creates visible effects before any gauge is used. Brown or straw-colored arcs located between heads provide the most obvious indication, since these zones lie at the edge of each head’s throw radius and lose coverage first when pressure declines. Heads that dribble instead of spray, rotors that stop partway through their arc, and misting heads that create fog rather than a distinct stream all indicate insufficient pressure at the zone. [Uneven water distribution](https://local-irrigation.mintlify.site/uneven-water-distribution) across a zone follows directly: plants closest to the supply receive sufficient water while those at the distant end remain dry. Pooling near heads sometimes appears when a broken lateral line loses pressure underground, causing nearby heads to underperform while the leak location becomes oversaturated. Leak detection performed during an irrigation inspection frequently identifies the precise location of pressure loss. [Broken sprinkler head](https://local-irrigation.mintlify.site/broken-sprinkler-head) situations sometimes share overlapping symptoms with pressure loss.
+Poor sprinkler flow creates visible effects before any gauge is used. Brown or straw-colored arcs located between heads provide the most obvious indication, since these zones lie at the edge of each head’s throw radius and lose coverage first when pressure declines. Heads that dribble instead of spray, rotors that stop partway through their arc, and misting heads that create fog rather than a distinct stream all indicate insufficient pressure at the zone. [Uneven water distribution](uneven-water-distribution.md) across a zone follows directly: plants closest to the supply receive sufficient water while those at the distant end remain dry. Pooling near heads sometimes appears when a broken lateral line loses pressure underground, causing nearby heads to underperform while the leak location becomes oversaturated. Leak detection performed during an irrigation inspection frequently identifies the precise location of pressure loss. [Broken sprinkler head](https://local-irrigation.mintlify.site/broken-sprinkler-head) situations sometimes share overlapping symptoms with pressure loss.
 
 ### How to diagnose low sprinkler water pressure
 
@@ -30,7 +30,7 @@ Low sprinkler water pressure occupies one end of a three-state range. Pressure m
 
 - [lawn sprinkler system contractor](https://local-irrigation.mintlify.site/lawn-sprinkler-system-contractor)
 
-- [uneven water distribution](https://local-irrigation.mintlify.site/uneven-water-distribution)
+- [uneven water distribution](uneven-water-distribution.md)
 
 ---
 

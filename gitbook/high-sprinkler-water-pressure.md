@@ -14,7 +14,7 @@ High sprinkler water pressure presents four primary measurable attributes that t
 
 ### How high sprinkler water pressure relates to the broader irrigation system
 
-High sprinkler water pressure appears as a downstream consequence of conditions that originate outside the irrigation system itself. Municipal supply pressure in many Clearwater neighborhoods runs between 60 and 100 psi at the meter, and that range already pushes against the upper limit most residential heads tolerate. A pressure-reducing valve (PRV) installed on the main supply line is the standard control point, and a failed or missing PRV passes full street pressure into every zone. [Irrigation system contractors](https://local-irrigation.mintlify.site/lawn-sprinkler-system-contractor) size the PRV and the zone valves together during design so that dynamic pressure at the farthest head stays within the manufacturer's rated range. A controller programming error that runs multiple zones simultaneously can shift pressure distribution across the system, creating over-pressurization in the zones that remain open. [Controller programming errors](https://local-irrigation.mintlify.site/controller-programming-error) of this type are worth ruling out before replacing hardware, because the fix is a schedule correction rather than a parts repair.
+High sprinkler water pressure appears as a downstream consequence of conditions that originate outside the irrigation system itself. Municipal supply pressure in many Clearwater neighborhoods runs between 60 and 100 psi at the meter, and that range already pushes against the upper limit most residential heads tolerate. A pressure-reducing valve (PRV) installed on the main supply line is the standard control point, and a failed or missing PRV passes full street pressure into every zone. [Irrigation system contractors](https://local-irrigation.mintlify.site/lawn-sprinkler-system-contractor) size the PRV and the zone valves together during design so that dynamic pressure at the farthest head stays within the manufacturer's rated range. A controller programming error that runs multiple zones simultaneously can shift pressure distribution across the system, creating over-pressurization in the zones that remain open. [Controller programming errors](controller-programming-error.md) of this type are worth ruling out before replacing hardware, because the fix is a schedule correction rather than a parts repair.
 
 ### Common signs of an over-pressurized sprinkler system
 
@@ -32,7 +32,7 @@ Reducing high sprinkler pressure requires identifying whether the source is the 
 
 - [wet spots](wet-spots.md)
 
-- [controller programming error](https://local-irrigation.mintlify.site/controller-programming-error)
+- [controller programming error](controller-programming-error.md)
 
 ---
 

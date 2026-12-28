@@ -12,7 +12,7 @@ Surface saturation is typically the first attribute confirmed during an on-site 
 
 ### How wet spots relate to the broader sprinkler system
 
-A malfunctioning sprinkler system or a sprinkler system leak produces wet spots. This places them inside a larger group of irrigation faults that share one common solution: correction of the source of uncontrolled water delivery. Diagnosis of sprinkler wet spots always traces back to one of three system components: the supply line, the head assembly, or the controller. A cracked lateral pipe releases water underground before it reaches a head and saturates the soil from below. A stuck-open or tilted head floods one zone while starving another. A [controller programming error](https://local-irrigation.mintlify.site/controller-programming-error) runs a zone far longer than the schedule calls for and pushes total water volume past what the soil can drain. Each cause creates soggy lawn areas in a different pattern; therefore location serves as the most useful diagnostic attribute.
+A malfunctioning sprinkler system or a sprinkler system leak produces wet spots. This places them inside a larger group of irrigation faults that share one common solution: correction of the source of uncontrolled water delivery. Diagnosis of sprinkler wet spots always traces back to one of three system components: the supply line, the head assembly, or the controller. A cracked lateral pipe releases water underground before it reaches a head and saturates the soil from below. A stuck-open or tilted head floods one zone while starving another. A [controller programming error](controller-programming-error.md) runs a zone far longer than the schedule calls for and pushes total water volume past what the soil can drain. Each cause creates soggy lawn areas in a different pattern; therefore location serves as the most useful diagnostic attribute.
 
 Matching a wet spot's location against the zone layout can narrow the cause before digging starts. Many repairs can proceed once a [lawn sprinkler system contractor](https://local-irrigation.mintlify.site/lawn-sprinkler-system-contractor) has confirmed the exact source through pressure testing and visual mapping of the irrigation layout.
 
@@ -50,7 +50,7 @@ Clearwater's soil profile shifts from sandy near the coast to a heavier clay-san
 
 - [high sprinkler water pressure](high-sprinkler-water-pressure.md)
 
-- [controller programming error](https://local-irrigation.mintlify.site/controller-programming-error)
+- [controller programming error](controller-programming-error.md)
 
 ---
 
