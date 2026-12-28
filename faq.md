@@ -226,7 +226,7 @@ A water supply line for irrigation, called an irrigation line or irrigation main
 
 ## What is low water pressure?
 
-Low water pressure, called reduced water pressure, is a hydraulic problem in which water flow falls below the minimum PSI required for a sprinkler system or plumbing fixture to operate correctly, covering static supply conditions, dynamic pressure drops during active flow, inadequate flow rates at individual heads, and the cumulative effect those shortfalls have on zone coverage, plant health and system longevity. Low water pressure is a type of hydraulic problem, placing it in the same category as water hammer, pipe surge and flow restriction faults. Local Irrigation serves Clearwater and the surrounding communities, handling sprinkler repair, irrigation inspection and full irrigation installation for residential and commercial properties throughout Pinellas County.
+Low water pressure, called reduced water pressure, is a hydraulic problem in which water flow falls below the minimum PSI required for a sprinkler system or plumbing fixture to operate correctly, covering static supply conditions, dynamic pressure drops during active flow, inadequate flow rates at individual heads, and the cumulative effect those shortfalls have on zone coverage, plant health and system longevity. Low water pressure is a type of hydraulic problem, placing it in the same category as water hammer, pipe surge and flow restriction faults. Local irrigation services in Clearwater and the surrounding Pinellas County communities can include sprinkler repair, irrigation inspection and full irrigation installation.
 
 ## What is uneven lawn hydration?
 
