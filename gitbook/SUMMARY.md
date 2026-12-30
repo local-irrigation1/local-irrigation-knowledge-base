@@ -8,6 +8,7 @@
 * [Seasonal Sprinkler Adjustment](seasonal-sprinkler-adjustment.md)
 * [Irrigation Controller Repair](irrigation-controller-repair.md)
 * [Smart Irrigation Controller](smart-irrigation-controller.md)
+* [WiFi Sprinkler Controller](wifi-sprinkler-controller.md)
 * [Weather-Based Controllers](weather-based-controllers.md)
 * [Master Valve](master-valve.md)
 * [Automatic Shut-Off Valves](automatic-shut-off-valves.md)
