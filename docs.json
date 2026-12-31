@@ -61,6 +61,15 @@
         ]
       },
       {
+        "group": "Yard Drainage",
+        "pages": [
+          "downspout-drainage-system",
+          "pvc-drainage-pipe",
+          "standing-water-in-yard",
+          "yard-flooding"
+        ]
+      },
+      {
         "group": "Water Use & Rules",
         "pages": [
           "backflow-prevention-regulations",
@@ -105,6 +114,8 @@
           "pipe-laying",
           "backfilling",
           "matched-precipitation-rate",
+          "grading-and-regrading",
+          "channel-drain",
           "office-clearwater",
           "office-palm-harbor"
         ]
