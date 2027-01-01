@@ -11,6 +11,7 @@
 * [WiFi Sprinkler Controller](wifi-sprinkler-controller.md)
 * [Weather-Based Controllers](weather-based-controllers.md)
 * [Master Valve](master-valve.md)
+* [Zone Valve Solenoid](zone-valve-solenoid.md)
 * [Automatic Shut-Off Valves](automatic-shut-off-valves.md)
 * [Pressure Regulating Valve](pressure-regulating-valve.md)
 * [Double Check Valve Assembly](double-check-valve-assembly.md)
@@ -22,6 +23,8 @@
 * [Insured Sprinkler Contractor](insured-sprinkler-contractor.md)
 * [Irrigation Valve Repair](irrigation-valve-repair.md)
 * [Sprinkler Heads](sprinkler-heads.md)
+* [Seasonal Adjustments for Sprinkler Systems](seasonal-adjustments-for-sprinkler-systems.md)
+* [Permit Requirements for Sprinkler Installation](permit-requirements-for-sprinkler-installation.md)
 
 ## Water Use & Rules
 
